@@ -4,6 +4,10 @@ All entries are in English. Historical entries below are reconstructed from Git 
 
 ## Unreleased
 
+- Removed the former game partner card, SVG asset and all associated profile and documentation references. Zephyrus Prosperity remains the sole partner.
+
+- Verification: the tracked working tree contains no former-partner references; all 10 remaining SVGs parse successfully, profile image paths target existing assets on `main`, and the partner section links only to Zephyrus. Diff formatting passed. No application build was required; the rendered GitHub profile was not browser-checked.
+
 - Removed the redundant Repositories navigation button from the organization profile.
 
 - Unified game and partner cards at a compact 360-pixel display width while preserving their aspect ratio.
@@ -15,8 +19,8 @@ All entries are in English. Historical entries below are reconstructed from Git 
 - Added branded SVG navigation buttons for games, the studio, news, and the press kit, alongside the existing website and repository links.
 
 - Replaced the public profile table with a branded SVG card for Anora’s Legacy linking to its official website.
-- Corrected the game section to feature DynatriSoft’s own game and removed the mistakenly included Nexlo game cards.
-- Added SVG partner cards for Zephyrus and Nexlo Games, in that order, using their official logos.
+- Corrected the game section to feature DynatriSoft’s own game and removed the mistakenly included external game cards.
+- Added SVG partner cards for the then-current partner list using official logos.
 
 - Replaced plain website and repository navigation links with accessible blue SVG buttons featuring arrows, clipped corners, and offset shadows; preserved existing destinations and light/dark banners.
 
