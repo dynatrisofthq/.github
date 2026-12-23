@@ -4,6 +4,9 @@ All entries are in English. Historical entries below are reconstructed from Git 
 
 ## Unreleased
 
+- Replaced the combined project banner with three separate game cards using the existing official artwork and logos for Nations Unfold, Born of Broken Stars, and Nations Unfold: Nordic Rise. Preserved the original banner files and added accessible labels for each game.
+- Verification: all three card images decode at 920 by 430 pixels and match their official source files byte for byte. Remaining SVGs parse, all 12 profile image references resolve locally, and diff formatting passes. The rendered GitHub profile was not browser-checked.
+
 - Replaced the retired Anora’s Legacy profile card with a full-width banner featuring Nations Unfold, Born of Broken Stars, and Nations Unfold: Nordic Rise as projects in development. Linked the banner to the studio games section and removed the retired card asset.
 - Verification: all 10 SVG assets parse successfully and all 10 profile image references resolve to local assets with raw URLs targeting `main`. Confirmed the retired game is absent from the public profile and diff formatting passes. The rendered GitHub profile was not browser-checked.
 

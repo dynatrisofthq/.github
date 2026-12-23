@@ -25,9 +25,9 @@ Our focus is simple: turn ideas into useful digital experiences, with attention 
 ### Games
 
 <p align="center">
-  <a href="https://dynatrisoft.com/en#games">
-    <img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/banner-projects.svg" alt="In development: Nations Unfold, Born of Broken Stars, and Nations Unfold: Nordic Rise" width="100%">
-  </a>
+  <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nations-unfold.png" alt="Nations Unfold - in development" width="280" height="131"></a>
+  <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-born-of-broken-stars.png" alt="Born of Broken Stars - in development" width="280" height="131"></a>
+  <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nordic-rise.jpg" alt="Nations Unfold: Nordic Rise - in development" width="280" height="131"></a>
 </p>
 
 ### Partners
