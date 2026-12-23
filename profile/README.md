@@ -26,7 +26,6 @@ Our focus is simple: turn ideas into useful digital experiences, with attention 
 
 <p align="center">
   <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nations-unfold.png" alt="Nations Unfold - in development" width="32%"></a>&nbsp;&nbsp;
-  <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-born-of-broken-stars.png" alt="Born of Broken Stars - in development" width="32%"></a>&nbsp;&nbsp;
   <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nordic-rise.jpg" alt="Nations Unfold: Nordic Rise - in development" width="32%"></a>
 </p>
 

@@ -4,6 +4,10 @@ All entries are in English. Historical entries below are reconstructed from Git 
 
 ## Unreleased
 
+- Verification: all 11 profile image references resolve locally, SVG assets parse, exactly two game banners remain and diff formatting passes. The live GitHub profile was not changed or browser-checked.
+
+- Remove the cancelled project banner, asset and documentation references from the organization profile. Keep the two remaining game banners and partner card.
+
 - Redesigned the Zephyrus Prosperity partner card with a charcoal surface, restrained red lighting, geometric details and a subtle official-symbol watermark. Enlarged and left-aligned the official outlined wordmark with generous margins and restored a compact website arrow. Retained the original logo paths, website destination and responsive width.
 - Verification: rendered the SVG successfully at 720 and 267 pixels wide and inspected both previews for wordmark clipping and small-size readability. SVG parsing and diff formatting checks pass.
 
@@ -20,10 +24,10 @@ All entries are in English. Historical entries below are reconstructed from Git 
 - Matched game and partner cards to a shared 3:2 format and 240 by 160 display size. Added rounded game card frames with the original artwork, logos, titles and development status. Placed the games in one three-column table with consistent cell spacing.
 - Verification: all SVGs parse and all three embedded artworks decode successfully. Confirmed one table row with three game cards, matching display dimensions for all four game/partner cards, and valid local profile image paths. Diff formatting passes; the rendered GitHub profile was not browser-checked.
 
-- Replaced the combined project banner with three separate game cards using the existing official artwork and logos for Nations Unfold, Born of Broken Stars, and Nations Unfold: Nordic Rise. Preserved the original banner files and added accessible labels for each game.
+- Replaced the combined project banner with three separate game cards using the existing official artwork and logos for the then-active game projects. Preserved the original banner files and added accessible labels for each game.
 - Verification: all three card images decode at 920 by 430 pixels and match their official source files byte for byte. Remaining SVGs parse, all 12 profile image references resolve locally, and diff formatting passes. The rendered GitHub profile was not browser-checked.
 
-- Replaced the retired Anora’s Legacy profile card with a full-width banner featuring Nations Unfold, Born of Broken Stars, and Nations Unfold: Nordic Rise as projects in development. Linked the banner to the studio games section and removed the retired card asset.
+- Replaced the retired Anora’s Legacy profile card with a full-width banner featuring the then-active game projects as projects in development. Linked the banner to the studio games section and removed the retired card asset.
 - Verification: all 10 SVG assets parse successfully and all 10 profile image references resolve to local assets with raw URLs targeting `main`. Confirmed the retired game is absent from the public profile and diff formatting passes. The rendered GitHub profile was not browser-checked.
 
 - Removed the former game partner card, SVG asset and all associated profile and documentation references. Zephyrus Prosperity remains the sole partner.
