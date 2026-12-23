@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">DynatriSoft Studios - Projects in development</title>
+  <desc id="desc">Nations Unfold, Born of Broken Stars, and Nations Unfold: Nordic Rise. Three projects currently in development.</desc>
+  <defs>
+    <linearGradient id="ocean" x2="0" y2="1">
+      <stop stop-color="#163B50"/><stop offset="1" stop-color="#0A1828"/>
+    </linearGradient>
+    <linearGradient id="cosmos" x2="0" y2="1">
+      <stop stop-color="#302447"/><stop offset="1" stop-color="#121626"/>
+    </linearGradient>
+    <linearGradient id="north" x2="0" y2="1">
+      <stop stop-color="#173E43"/><stop offset="1" stop-color="#0A1B28"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="16" fill="#080F1D"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="32" y="42" fill="#9BB4CF" font-size="14" font-weight="700" letter-spacing="3">DYNATRISOFT STUDIOS</text>
+    <circle cx="988" cy="37" r="4" fill="#38BDF8"/>
+    <text x="1002" y="42" fill="#D8E9FC" font-size="13" letter-spacing="1">IN DEVELOPMENT</text>
+    <rect x="24" y="68" width="376" height="328" rx="10" fill="url(#ocean)"/>
+    <rect x="412" y="68" width="376" height="328" rx="10" fill="url(#cosmos)"/>
+    <rect x="800" y="68" width="376" height="328" rx="10" fill="url(#north)"/>
+    <g fill="none" stroke="#D8BB7D">
+      <circle cx="212" cy="182" r="59" opacity=".25"/>
+      <circle cx="212" cy="182" r="45" opacity=".5"/>
+      <path d="M212 106V258M136 182H288" opacity=".35"/>
+      <path d="M212 121L225 169L273 182L225 195L212 243L199 195L151 182L199 169Z" stroke-width="2"/>
+    </g>
+    <path d="M212 149L221 182L212 215L203 182Z" fill="#E7CF98"/>
+    <g fill="none" stroke="#C8B2EA">
+      <circle cx="600" cy="182" r="62" opacity=".2"/>
+      <path d="M548 220L584 161L618 204L654 136" opacity=".5"/>
+      <path d="M600 116L609 146L639 155L609 164L600 194L591 164L561 155L591 146Z" stroke-width="2"/>
+      <path d="M643 192L648 208L664 213L648 218L643 234L638 218L622 213L638 208Z"/>
+    </g>
+    <g fill="#E3D7FA">
+      <circle cx="548" cy="220" r="3"/><circle cx="584" cy="161" r="3"/>
+      <circle cx="618" cy="204" r="3"/><circle cx="654" cy="136" r="3"/>
+      <circle cx="555" cy="128" r="2"/><circle cx="570" cy="245" r="2"/>
+    </g>
+    <g fill="none" stroke="#A5D7D1">
+      <path d="M915 231L960 153L988 193L1017 132L1064 231Z" stroke-width="2"/>
+      <path d="M944 181L960 192L972 171M1001 166L1017 178L1030 154" opacity=".6"/>
+      <path d="M922 135Q961 98 999 125T1060 117M922 147Q961 110 999 137T1060 129" opacity=".3"/>
+      <path d="M912 244H1065" opacity=".3"/>
+    </g>
+    <g text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700">
+      <text x="212" y="300" fill="#F0DFB8" font-size="30">Nations Unfold</text>
+      <text x="600" y="295" fill="#E8DDF7" font-size="27">Born of</text>
+      <text x="600" y="330" fill="#E8DDF7" font-size="27">Broken Stars</text>
+      <text x="988" y="292" fill="#D5EBE7" font-size="24">Nations Unfold:</text>
+      <text x="988" y="330" fill="#D5EBE7" font-size="32">Nordic Rise</text>
+    </g>
+    <path d="M176 360H248" stroke="#D8BB7D" opacity=".5"/>
+    <path d="M564 360H636" stroke="#C8B2EA" opacity=".5"/>
+    <path d="M952 360H1024" stroke="#A5D7D1" opacity=".5"/>
+  </g>
+</svg>

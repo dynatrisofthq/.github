@@ -25,8 +25,8 @@ Our focus is simple: turn ideas into useful digital experiences, with attention 
 ### Games
 
 <p align="center">
-  <a href="https://anoraslegacy.com/en">
-    <img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-anoras-legacy.svg" alt="Anora’s Legacy — visit the official game website" width="360">
+  <a href="https://dynatrisoft.com/en#games">
+    <img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/banner-projects.svg" alt="In development: Nations Unfold, Born of Broken Stars, and Nations Unfold: Nordic Rise" width="100%">
   </a>
 </p>
 

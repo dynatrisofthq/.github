@@ -4,6 +4,9 @@ All entries are in English. Historical entries below are reconstructed from Git 
 
 ## Unreleased
 
+- Replaced the retired Anora’s Legacy profile card with a full-width banner featuring Nations Unfold, Born of Broken Stars, and Nations Unfold: Nordic Rise as projects in development. Linked the banner to the studio games section and removed the retired card asset.
+- Verification: all 10 SVG assets parse successfully and all 10 profile image references resolve to local assets with raw URLs targeting `main`. Confirmed the retired game is absent from the public profile and diff formatting passes. The rendered GitHub profile was not browser-checked.
+
 - Removed the former game partner card, SVG asset and all associated profile and documentation references. Zephyrus Prosperity remains the sole partner.
 
 - Verification: the tracked working tree contains no former-partner references; all 10 remaining SVGs parse successfully, profile image paths target existing assets on `main`, and the partner section links only to Zephyrus. Diff formatting passed. No application build was required; the rendered GitHub profile was not browser-checked.
