@@ -24,13 +24,11 @@ Our focus is simple: turn ideas into useful digital experiences, with attention 
 
 ### Games
 
-<table align="center">
-  <tr>
-    <td align="center"><a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nations-unfold.svg" alt="Nations Unfold - in development" width="240" height="160"></a></td>
-    <td align="center"><a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-born-of-broken-stars.svg" alt="Born of Broken Stars - in development" width="240" height="160"></a></td>
-    <td align="center"><a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nordic-rise.svg" alt="Nations Unfold: Nordic Rise - in development" width="240" height="160"></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nations-unfold.svg" alt="Nations Unfold - in development" width="240" height="160"></a>&nbsp;&nbsp;
+  <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-born-of-broken-stars.svg" alt="Born of Broken Stars - in development" width="240" height="160"></a>&nbsp;&nbsp;
+  <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nordic-rise.svg" alt="Nations Unfold: Nordic Rise - in development" width="240" height="160"></a>
+</p>
 
 ### Partners
 

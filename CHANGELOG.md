@@ -4,6 +4,8 @@ All entries are in English. Historical entries below are reconstructed from Git 
 
 ## Unreleased
 
+- Removed the game layout table to eliminate GitHub’s visible grid borders. Kept the 240 by 160 cards in a centered row with explicit spacing between links.
+
 - Matched game and partner cards to a shared 3:2 format and 240 by 160 display size. Added rounded game card frames with the original artwork, logos, titles and development status. Placed the games in one three-column table with consistent cell spacing.
 - Verification: all SVGs parse and all three embedded artworks decode successfully. Confirmed one table row with three game cards, matching display dimensions for all four game/partner cards, and valid local profile image paths. Diff formatting passes; the rendered GitHub profile was not browser-checked.
 
