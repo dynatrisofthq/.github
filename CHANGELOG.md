@@ -4,6 +4,8 @@ All entries are in English. Historical entries below are reconstructed from Git 
 
 ## Unreleased
 
+- Applied the supplied Zephyrus brand kit’s official vector symbol, outlined wordmark and surface color to the simplified partner card. Arranged the wordmark on two readable lines without font dependencies or extra copy.
+
 - Simplified the Zephyrus Prosperity partner card to its enlarged official bear logo and full brand name. Removed the small partner label, number, domain, decorative circles, divider and arrow to improve readability at profile size. Preserved the existing website link, colors and card proportions. Renamed the asset to refresh the cached profile image.
 
 - Enlarged game banners and the partner card to 32% of the available profile width. Removed the game title/status footer panels and restored the original artwork with official logos, preserving native aspect ratios and spacing between games.
