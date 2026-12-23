@@ -34,7 +34,7 @@ Our focus is simple: turn ideas into useful digital experiences, with attention 
 
 <p align="center">
   <a href="https://zephyrushq.com">
-    <img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-zephyrus.svg" alt="Zephyrus - zephyrushq.com" width="32%">
+    <img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-zephyrus.svg" alt="Zephyrus Prosperity - visit the official website" width="32%">
   </a>
 </p>
 

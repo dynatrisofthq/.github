@@ -4,6 +4,8 @@ All entries are in English. Historical entries below are reconstructed from Git 
 
 ## Unreleased
 
+- Simplified the Zephyrus Prosperity partner card to its enlarged official bear logo and full brand name. Removed the small partner label, number, domain, decorative circles, divider and arrow to improve readability at profile size. Preserved the existing website link, colors and card proportions.
+
 - Enlarged game banners and the partner card to 32% of the available profile width. Removed the game title/status footer panels and restored the original artwork with official logos, preserving native aspect ratios and spacing between games.
 - Verification: inspected the published GitHub profile at the default desktop viewport and at 1024 pixels wide. All game images load, remain on one row with equal spacing, and have no footer panels. Banners measure approximately 267 pixels wide at the default viewport, compared with the previous fixed 240 pixels. Image decoding, local asset references and diff formatting checks pass.
 
