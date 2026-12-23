@@ -24,17 +24,19 @@ Our focus is simple: turn ideas into useful digital experiences, with attention 
 
 ### Games
 
-<p align="center">
-  <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nations-unfold.png" alt="Nations Unfold - in development" width="280" height="131"></a>
-  <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-born-of-broken-stars.png" alt="Born of Broken Stars - in development" width="280" height="131"></a>
-  <a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nordic-rise.jpg" alt="Nations Unfold: Nordic Rise - in development" width="280" height="131"></a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nations-unfold.svg" alt="Nations Unfold - in development" width="240" height="160"></a></td>
+    <td align="center"><a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-born-of-broken-stars.svg" alt="Born of Broken Stars - in development" width="240" height="160"></a></td>
+    <td align="center"><a href="https://dynatrisoft.com/en#games"><img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-nordic-rise.svg" alt="Nations Unfold: Nordic Rise - in development" width="240" height="160"></a></td>
+  </tr>
+</table>
 
 ### Partners
 
 <p align="center">
   <a href="https://zephyrushq.com">
-    <img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-zephyrus.svg" alt="Zephyrus — zephyrushq.com" width="360">
+    <img src="https://raw.githubusercontent.com/dynatrisofthq/.github/main/profile/assets/card-zephyrus.svg" alt="Zephyrus - zephyrushq.com" width="240" height="160">
   </a>
 </p>
 

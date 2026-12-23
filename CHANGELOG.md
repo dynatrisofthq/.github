@@ -4,6 +4,9 @@ All entries are in English. Historical entries below are reconstructed from Git 
 
 ## Unreleased
 
+- Matched game and partner cards to a shared 3:2 format and 240 by 160 display size. Added rounded game card frames with the original artwork, logos, titles and development status. Placed the games in one three-column table with consistent cell spacing.
+- Verification: all SVGs parse and all three embedded artworks decode successfully. Confirmed one table row with three game cards, matching display dimensions for all four game/partner cards, and valid local profile image paths. Diff formatting passes; the rendered GitHub profile was not browser-checked.
+
 - Replaced the combined project banner with three separate game cards using the existing official artwork and logos for Nations Unfold, Born of Broken Stars, and Nations Unfold: Nordic Rise. Preserved the original banner files and added accessible labels for each game.
 - Verification: all three card images decode at 920 by 430 pixels and match their official source files byte for byte. Remaining SVGs parse, all 12 profile image references resolve locally, and diff formatting passes. The rendered GitHub profile was not browser-checked.
 
