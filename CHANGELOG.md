@@ -4,6 +4,9 @@ All entries are in English. Historical entries below are reconstructed from Git 
 
 ## Unreleased
 
+- Redesigned the Zephyrus Prosperity partner card with a charcoal surface, restrained red lighting, geometric details and a subtle official-symbol watermark. Enlarged and left-aligned the official outlined wordmark with generous margins and restored a compact website arrow. Retained the original logo paths, website destination and responsive width.
+- Verification: rendered the SVG successfully at 720 and 267 pixels wide and inspected both previews for wordmark clipping and small-size readability. SVG parsing and diff formatting checks pass.
+
 - Applied the supplied Zephyrus brand kit’s official vector symbol, outlined wordmark and surface color to the simplified partner card. Arranged the wordmark on two readable lines without font dependencies or extra copy.
 
 - Simplified the Zephyrus Prosperity partner card to its enlarged official bear logo and full brand name. Removed the small partner label, number, domain, decorative circles, divider and arrow to improve readability at profile size. Preserved the existing website link, colors and card proportions. Renamed the asset to refresh the cached profile image.
