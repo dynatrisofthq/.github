@@ -4,6 +4,13 @@ All entries are in English. Historical entries below are reconstructed from Git 
 
 ## Unreleased
 
+- Branding verification: all 11 profile image references resolve locally, SVG assets parse, and the refreshed Vera Cruz banner matches the approved game export byte for byte. Diff formatting passes. No live GitHub publication or browser check was performed.
+
+- Refresh the Vera Cruz banner with the approved stronger gold ring and cross outline. Preserve its native 920x430 composition, profile layout and existing destinations.
+
+- Updated the first game banner and accessible label to Nations Unfold: Vera Cruz, using its approved cross identity and original 920x430 Steam header. Kept Nordic Rise, the profile layout and website destinations unchanged.
+- Verification: all 11 profile image references resolve locally, SVG assets parse, and the Vera Cruz banner matches the approved game export byte for byte at 920x430. Two game banners and their website destinations remain intact; diff formatting passes. The live GitHub profile was not changed or browser-checked.
+
 - Verification: all 11 profile image references resolve locally, SVG assets parse, exactly two game banners remain and diff formatting passes. The live GitHub profile was not changed or browser-checked.
 
 - Remove the cancelled project banner, asset and documentation references from the organization profile. Keep the two remaining game banners and partner card.
